@@ -8,7 +8,7 @@ The project reproduces CNNpred on five U.S. stock indices and compares three imp
 - `ablations.py`: run the seven modified settings (B–H).
 - `core.py`: shared data preparation, model, training and evaluation code.
 - `tables_and_curves.py`: calculate the complete Macro F1 score and accuracy tables and plot the learning curves from newly generated training records.
-- `data/`: the five original CNNpred CSV files.
+- `data`: the five original CNNpred CSV files.
 
 ## Run
 
