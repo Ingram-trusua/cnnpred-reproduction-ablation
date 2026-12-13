@@ -4,7 +4,7 @@ The project reproduces CNNpred on five U.S. stock indices and compares three imp
 
 ## Files
 
-- `reproduce.py`: run the reproduced model (setting A).
+- `reproduction.py`: run the reproduced model (setting A).
 - `ablations.py`: run the seven modified settings (B–H).
 - `core.py`: shared data preparation, model, training and evaluation code.
 - `tables_and_curves.py`: calculate the complete Macro F1 score and accuracy tables and plot the learning curves from generated training records.
