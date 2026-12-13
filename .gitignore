@@ -1,0 +1,7 @@
+outputs/
+generated/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
